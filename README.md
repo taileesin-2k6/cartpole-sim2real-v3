@@ -7,6 +7,13 @@ signed 10-bit PWM commands for an ESP32-controlled real cartpole.
 This repository is the curated V3 release. It intentionally excludes V0, V2,
 V4, caches, multi-gigabyte raw campaigns, and superseded checkpoints.
 
+## Research article
+
+Read the public technical article in either language:
+
+- [English — From Encoder Counts to Direct PWM](https://taileesin-2k6.github.io/)
+- [Tiếng Việt — Từ encoder count đến direct PWM](https://taileesin-2k6.github.io/vi/)
+
 ## Research status
 
 V3 is an engineering research prototype, not a claim of a perfect physical
@@ -259,4 +266,3 @@ Project-authored code and documentation are licensed under the
 The license does not relicense Isaac Lab, Isaac Sim, NVIDIA assets, ESP32
 libraries, PyTorch, RSL-RL or any other third-party dependency. The cartpole
 binary USD is deliberately omitted; users generate it from the upstream source.
-
