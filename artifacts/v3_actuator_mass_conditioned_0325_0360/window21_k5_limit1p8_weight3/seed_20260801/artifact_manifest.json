@@ -1,0 +1,58 @@
+{
+  "schema_version": 3,
+  "artifact_type": "v3_actuator_force_dataset",
+  "kinematic_dataset_sha256": "c524c295941091c34a32c35f94c0ab6726098196d128d552b155ea3119585fd7",
+  "kinematic_manifest_sha256": "8549cb6a76691b32b5eb8de475703194f9eee3461fab9e66ea97200636bb379e",
+  "kinematic_artifact_manifest_sha256": "f144a43b8b500525999e05eb86d388783e868ba710ea975b691ace3c70c334e4",
+  "moving_mass_contract_sha256": "6c21cf355cd14054665e2006176a162b08052ec1a56cedab8599dbdfd96e585e",
+  "moving_mass_kg": 0.348,
+  "moving_mass_support_kg": [
+    0.325,
+    0.36
+  ],
+  "heldout_included": false,
+  "heldout_policy": "untouched_policy50_heldout_not_present_in_trainer_dataset",
+  "regime_codes": {
+    "coast": 0,
+    "deadzone": 1,
+    "policy50": 2,
+    "random": 3,
+    "reversal": 4
+  },
+  "input_pwm_field": "pwm_applied",
+  "force_label_equation": "d_dx_horizontal_generalized_momentum_free_pole",
+  "pole_angle_preprocessing": "unwrap_encoder_counts_then_savgol",
+  "network_feature_position_source": "encoder_cart_count_div_60000",
+  "network_feature_velocity_source": "logged_firmware_causal_cart_velocity_tau_0p001s",
+  "force_label_filter": "savgol",
+  "filter_window": 21,
+  "filter_order": 3,
+  "physics_dt_s": 0.002,
+  "command_delay_s": 0.004,
+  "command_delay_steps": 2,
+  "command_delay_nominal_steps": 2,
+  "command_delay_allowed_steps": [
+    1,
+    2
+  ],
+  "command_delay_definition": "pi_send_to_esp_first_pwm_write",
+  "network_output_mode": "residual_correction",
+  "network_file": "actuator_network.pt",
+  "scaler_file": "actuator_scaler.pt",
+  "residual_limit_n": 1.8,
+  "accepted_for_ppo": false,
+  "mass_conditioned": true,
+  "moving_mass_feature": {
+    "min_kg": 0.325,
+    "nominal_kg": 0.348,
+    "max_kg": 0.36,
+    "normalization_center_kg": 0.3425,
+    "normalization_scale_kg": 0.017499999999999988,
+    "normalization": "z=(moving_mass_kg-normalization_center_kg)/normalization_scale_kg",
+    "sampling": "one value per complete run; 5 equal bins per epoch"
+  },
+  "input_feature_count": 18,
+  "policy_observes_moving_mass": false,
+  "moving_mass_support_type": "continuous_episode_constant",
+  "moving_mass_contract": "/home/taileesin123/Documents/cartpole/cartpole-sim2real/artifacts/v3_actuator_mass_contract_20260715_conditioned_0325_0360/moving_mass_contract.json"
+}

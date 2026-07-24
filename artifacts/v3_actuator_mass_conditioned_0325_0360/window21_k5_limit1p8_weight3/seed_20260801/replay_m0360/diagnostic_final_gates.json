@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "evaluation_scope": "moving_mass_0.360kg_reused_heldout_diagnostic_500hz",
+  "heldout_used_for_training_or_selection": true,
+  "promotion_eligible": false,
+  "reversal_timing": {
+    "definition": "cart_velocity_zero_crossing_response_latency_after_each_applied_pwm_reversal",
+    "trace_resolution_ms": 2.0,
+    "minimum_real_velocity_m_s": 0.025,
+    "search_window_ms": 300.0,
+    "command_alignment_search_ms": 20.0,
+    "gate_limit_ms": 20.0,
+    "eligible_events": 4,
+    "matched_events": 4,
+    "unmatched_events": 0,
+    "mean_abs_error_ms": 8.498489944881019,
+    "max_abs_error_ms": 16.88276934343469,
+    "events_within_limit": 4,
+    "gate_pass": true,
+    "events": [
+      {
+        "run_id": 33001,
+        "real_reversal_time_s": 0.536,
+        "sim_reversal_time_s": 0.544,
+        "old_pwm": 310,
+        "new_pwm": -690,
+        "real_crossing_time_s": 0.5517302702187822,
+        "sim_crossing_time_s": 0.5600227244092253,
+        "signed_error_ms": 0.2924541904431033
+      },
+      {
+        "run_id": 33001,
+        "real_reversal_time_s": 1.216,
+        "sim_reversal_time_s": 1.224,
+        "old_pwm": -290,
+        "new_pwm": 710,
+        "real_crossing_time_s": 1.2337419554503677,
+        "sim_crossing_time_s": 1.2420940842099635,
+        "signed_error_ms": 0.35212875959578227
+      },
+      {
+        "run_id": 33002,
+        "real_reversal_time_s": 0.28600000000000003,
+        "sim_reversal_time_s": 0.304,
+        "old_pwm": 710,
+        "new_pwm": -290,
+        "real_crossing_time_s": 0.3162623693047408,
+        "sim_crossing_time_s": 0.35072897679079124,
+        "signed_error_ms": 16.4666074860505
+      },
+      {
+        "run_id": 33002,
+        "real_reversal_time_s": 0.756,
+        "sim_reversal_time_s": 0.764,
+        "old_pwm": -690,
+        "new_pwm": 310,
+        "real_crossing_time_s": 0.7830277332337868,
+        "sim_crossing_time_s": 0.8079105025772215,
+        "signed_error_ms": 16.88276934343469
+      }
+    ]
+  },
+  "base_reversal_timing_diagnostic": {
+    "definition": "cart_velocity_zero_crossing_response_latency_after_each_applied_pwm_reversal",
+    "trace_resolution_ms": 2.0,
+    "minimum_real_velocity_m_s": 0.025,
+    "search_window_ms": 300.0,
+    "command_alignment_search_ms": 20.0,
+    "gate_limit_ms": 20.0,
+    "eligible_events": 4,
+    "matched_events": 4,
+    "unmatched_events": 0,
+    "mean_abs_error_ms": 38.880826600123804,
+    "max_abs_error_ms": 85.77560954399671,
+    "events_within_limit": 2,
+    "gate_pass": false,
+    "events": [
+      {
+        "run_id": 33001,
+        "real_reversal_time_s": 0.536,
+        "sim_reversal_time_s": 0.544,
+        "old_pwm": 310,
+        "new_pwm": -690,
+        "real_crossing_time_s": 0.5517302702187822,
+        "sim_crossing_time_s": 0.5559996229718805,
+        "signed_error_ms": -3.7306472469016416
+      },
+      {
+        "run_id": 33001,
+        "real_reversal_time_s": 1.216,
+        "sim_reversal_time_s": 1.224,
+        "old_pwm": -290,
+        "new_pwm": 710,
+        "real_crossing_time_s": 1.2337419554503677,
+        "sim_crossing_time_s": 1.2360405296154202,
+        "signed_error_ms": -5.701425834947482
+      },
+      {
+        "run_id": 33002,
+        "real_reversal_time_s": 0.28600000000000003,
+        "sim_reversal_time_s": 0.304,
+        "old_pwm": 710,
+        "new_pwm": -290,
+        "real_crossing_time_s": 0.3162623693047408,
+        "sim_crossing_time_s": 0.42003797884873745,
+        "signed_error_ms": 85.77560954399671
+      },
+      {
+        "run_id": 33002,
+        "real_reversal_time_s": 0.756,
+        "sim_reversal_time_s": 0.764,
+        "old_pwm": -690,
+        "new_pwm": 310,
+        "real_crossing_time_s": 0.7830277332337868,
+        "sim_crossing_time_s": 0.8513433570084362,
+        "signed_error_ms": 60.31562377464938
+      }
+    ]
+  },
+  "near_zero_force": {
+    "definition": "deadzone_regime_below_static_breakaway_and_nearly_stationary_real_cart",
+    "samples": 1420,
+    "maximum_real_velocity_m_s": 0.025,
+    "real_abs_force_p90_n": 0.1487347034124585,
+    "base_abs_force_p90_n": 0.04201003834605217,
+    "candidate_abs_force_p90_n": 0.07900483980774885,
+    "base_force_mae_n": 0.06178423578509504,
+    "candidate_force_mae_n": 0.06933891500628239,
+    "candidate_does_not_exceed_real_p90": true,
+    "candidate_does_not_regress_force_mae": false,
+    "gate_basis": "candidate_p90_absolute_force_does_not_exceed_observed_real_p90",
+    "gate_pass": true
+  },
+  "diagnostic_gate_pass": true,
+  "accepted_for_ppo": false,
+  "evaluation_mass_kg": 0.36
+}

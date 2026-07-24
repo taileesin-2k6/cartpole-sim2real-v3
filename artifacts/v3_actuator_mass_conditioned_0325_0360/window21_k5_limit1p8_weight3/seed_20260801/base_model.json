@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "moving_mass_kg": 0.348,
+  "moving_mass_status": "rough_provisional_nominal_not_direct_metrology",
+  "approved_mass_support_kg": [
+    0.325,
+    0.36
+  ],
+  "pole_mass_kg": 0.153,
+  "pole_com_length_m": 0.17,
+  "history_lags": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    24,
+    32
+  ],
+  "feature_order": [
+    "duty_lags_8",
+    "velocity_lags_8",
+    "cart_position_m",
+    "moving_mass_z"
+  ],
+  "feature_position_source": "encoder_cart_count_div_60000",
+  "feature_velocity_source": "firmware_causal_cart_velocity_tau_0p001s",
+  "force_right_n": 3.15,
+  "force_left_n": 3.09,
+  "velocity_gain_n_s_m": 5.0,
+  "force_limit_right_n": 3.25,
+  "force_limit_left_n": 3.25,
+  "base_model_status": "selection_fitted_velocity_damping_candidate",
+  "approved_mass_support_type": "continuous_episode_constant"
+}

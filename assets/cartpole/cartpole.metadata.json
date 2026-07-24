@@ -1,0 +1,36 @@
+{
+  "source_usd": "http://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/IsaacLab/Robots/Classic/Cartpole/cartpole.usd",
+  "destination_usd": "/home/taileesin123/Documents/cartpole/cartpole-sim2real/assets/cartpole/cartpole.usd",
+  "dependencies": [
+    {
+      "source": "http://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/IsaacLab/Robots/Classic/Cartpole/Props/instanceable_meshes.usd",
+      "destination": "/home/taileesin123/Documents/cartpole/cartpole-sim2real/assets/cartpole/Props/instanceable_meshes.usd"
+    }
+  ],
+  "calibration_applied": {
+    "cart_mass_kg": 0.19,
+    "cart_length_m": 0.065,
+    "cart_width_m": 0.065,
+    "cart_height_m": 0.067,
+    "cart_body_z_offset_m": 0.02278,
+    "cart_pole_pivot_x_m": 0.0345,
+    "cart_pole_world_z_m": 0.0427,
+    "slider_length_m": 0.02,
+    "slider_width_m": 0.44,
+    "slider_height_m": 0.02,
+    "pole_mass_kg": 0.153,
+    "pole_length_tip_m": 0.373,
+    "pole_width_m": 0.017,
+    "pole_thickness_m": 0.004,
+    "pole_insert_depth_m": 0.004,
+    "pole_com_length_m": 0.17,
+    "pole_ixx_com_tuned_kg_m2": 0.003,
+    "pole_iyy_com_tuned_kg_m2": 0.0015,
+    "pole_izz_com_tuned_kg_m2": 3.9e-06,
+    "cart_to_pole_damping": 2.2e-06,
+    "cart_to_pole_friction": 5e-07,
+    "cart_to_pole_armature": 0.0023,
+    "rail_limit_left_m": -0.22,
+    "rail_limit_right_m": 0.22
+  }
+}

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cartpole-sim2real-v3"
+version = "0.1.0"
+description = "Measurement-driven direct-PWM cartpole sim-to-real task for IsaacLab 2.3.2"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Le Thanh Tai" },
+]
+dependencies = [
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "pyserial>=3.5",
+  "scipy>=1.11",
+]
+
+[tool.setuptools]
+package-dir = { "" = "source" }
+packages = [
+  "cartpole_sim2real_v3",
+  "cartpole_sim2real_v3.agents",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

@@ -1,0 +1,145 @@
+{
+  "firmware_metadata": [
+    "V3_META,firmware=cartpole_direct_pwm_v3_v6_gpio_marker,schema=2,pwm_bits=10,pwm_hw_max=1023,pwm_right=910,pwm_left=-910,dead_right=198,dead_left=-170",
+    "V3_META,control_hz=500,policy_hz=50,zero_mode=coast,motor_sign=-1,cart_sign=1,pole_sign=-1",
+    "V3_META,host_marker_pin=27,host_marker_edge=rising"
+  ],
+  "baud": 921600,
+  "control_hz": 500,
+  "command_rate_hz_nominal": 50.0,
+  "pattern": [
+    0,
+    -80,
+    0,
+    100,
+    0
+  ],
+  "transitions": 120,
+  "seed": 9917,
+  "platform": "linux",
+  "python": "3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]",
+  "port": "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0",
+  "dry_run_zero_only": false,
+  "timeout_stress_every": 0,
+  "timeout_stress_pause_ms": 125.0,
+  "gpio_marker_chip": "",
+  "gpio_marker_line": null,
+  "analysis": {
+    "analysis_mode": "measurement",
+    "measurement_eligible": true,
+    "dry_run_protocol_gate_pass": null,
+    "count_total": 120,
+    "count_valid": 120,
+    "clock_alignment": {
+      "min_rtt_us": 2860,
+      "median_rtt_us": 4298.5,
+      "offset_start_us": 47780088928.0,
+      "offset_end_us": 47780089908.5,
+      "offset_drift_us": 980.5
+    },
+    "delay_comm_ms": {
+      "count": 120,
+      "median": 2.0857684936523437,
+      "mad": 0.2546968841552735,
+      "p10": 1.6101408897399903,
+      "p90": 2.464167376708984,
+      "p95": 2.4880630771636967,
+      "min": 1.2438673934936524,
+      "max": 2.6009878005981446
+    },
+    "delay_control_ms": {
+      "count": 120,
+      "median": 1.871,
+      "mad": 0.06600000000000006,
+      "p10": 0.872,
+      "p90": 1.915,
+      "p95": 1.915,
+      "min": 0.864,
+      "max": 1.937
+    },
+    "delay_command_total_ms": {
+      "count": 120,
+      "median": 3.43069962310791,
+      "mad": 0.5162704010009764,
+      "p10": 2.6738286689758297,
+      "p90": 4.2751477104187,
+      "p95": 4.395323960113526,
+      "min": 2.138867393493652,
+      "max": 4.472987800598145
+    },
+    "delay_gpio_total_ms": {
+      "count": 0,
+      "median": null,
+      "mad": null,
+      "p10": null,
+      "p90": null,
+      "p95": null,
+      "min": null,
+      "max": null
+    },
+    "by_pwm": {
+      "-80": {
+        "count": 24,
+        "median": 3.511025787353516,
+        "mad": 0.57375537109375,
+        "p10": 2.561809910583496,
+        "p90": 4.271795882415772,
+        "p95": 4.327879016113281,
+        "min": 2.138867393493652,
+        "max": 4.472987800598145
+      },
+      "0": {
+        "count": 72,
+        "median": 3.4835232849121094,
+        "mad": 0.459258502960205,
+        "p10": 2.752352310943604,
+        "p90": 4.2719365409851076,
+        "p95": 4.399604821777344,
+        "min": 2.3146337890625,
+        "max": 4.431397758483887
+      },
+      "100": {
+        "count": 24,
+        "median": 3.3763581848144533,
+        "mad": 0.5776006469726562,
+        "p10": 2.4888318572998047,
+        "p90": 4.146902044677734,
+        "p95": 4.3035783794403075,
+        "min": 2.160527198791504,
+        "max": 4.336079833984375
+      }
+    },
+    "by_direction": {
+      "negative": {
+        "count": 24,
+        "median": 3.511025787353516,
+        "mad": 0.57375537109375,
+        "p10": 2.561809910583496,
+        "p90": 4.271795882415772,
+        "p95": 4.327879016113281,
+        "min": 2.138867393493652,
+        "max": 4.472987800598145
+      },
+      "zero": {
+        "count": 72,
+        "median": 3.4835232849121094,
+        "mad": 0.459258502960205,
+        "p10": 2.752352310943604,
+        "p90": 4.2719365409851076,
+        "p95": 4.399604821777344,
+        "min": 2.3146337890625,
+        "max": 4.431397758483887
+      },
+      "positive": {
+        "count": 24,
+        "median": 3.3763581848144533,
+        "mad": 0.5776006469726562,
+        "p10": 2.4888318572998047,
+        "p90": 4.146902044677734,
+        "p95": 4.3035783794403075,
+        "min": 2.160527198791504,
+        "max": 4.336079833984375
+      }
+    }
+  }
+}

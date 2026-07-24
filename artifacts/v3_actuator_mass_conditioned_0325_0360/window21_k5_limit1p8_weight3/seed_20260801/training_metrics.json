@@ -1,0 +1,119 @@
+{
+  "validation_force_mae_n": 0.36356741189956665,
+  "validation_force_rmse_n": 0.5572373867034912,
+  "validation_base_force_mae_n": 0.5265638828277588,
+  "validation_force_mae_improvement_n": 0.16299647092819214,
+  "network_output_mode": "residual_correction",
+  "residual_limit_n": 1.8,
+  "component_saturation_threshold_fraction": 0.98,
+  "validation_component_saturation_fraction": 0.02019689232110977,
+  "validation_final_force_clamp_saturation_fraction": 0.02408175729215145,
+  "force_epochs": 3000,
+  "force_epochs_completed": 394,
+  "best_validation_epoch": 194,
+  "best_validation_mse_n2": 0.4056701362133026,
+  "early_stop_patience": 200,
+  "train_loss_weighting": "inverse_regime_frequency",
+  "reversal_transition_weight": 3.0,
+  "reversal_transition_window_steps": {
+    "before": 10,
+    "after": 40
+  },
+  "train_reversal_transition_samples": 20298,
+  "validation_reversal_transition_samples": 5508,
+  "high_to_low_transition_weight": 1.0,
+  "high_to_low_transition_window_steps": {
+    "before": 60,
+    "after": 60
+  },
+  "high_to_low_minimum_incoming_velocity_m_s": 0.025,
+  "train_high_to_low_transition_samples": 0,
+  "validation_high_to_low_transition_samples": 0,
+  "validation_by_regime": {
+    "0": {
+      "samples": 4307,
+      "candidate_force_mae_n": 0.14696639776229858,
+      "candidate_force_rmse_n": 0.21582892537117004,
+      "base_force_mae_n": 0.1862258017063141,
+      "component_saturation_fraction": 0.0009287206872533086
+    },
+    "1": {
+      "samples": 7693,
+      "candidate_force_mae_n": 0.06306657940149307,
+      "candidate_force_rmse_n": 0.10114926099777222,
+      "base_force_mae_n": 0.05142532289028168,
+      "component_saturation_fraction": 0.0
+    },
+    "2": {
+      "samples": 2849,
+      "candidate_force_mae_n": 0.3621463179588318,
+      "candidate_force_rmse_n": 0.5579477548599243,
+      "base_force_mae_n": 0.7034472227096558,
+      "component_saturation_fraction": 0.06528606528606529
+    },
+    "3": {
+      "samples": 4802,
+      "candidate_force_mae_n": 0.2045803815126419,
+      "candidate_force_rmse_n": 0.27444061636924744,
+      "base_force_mae_n": 0.3715223968029022,
+      "component_saturation_fraction": 0.0008329862557267805
+    },
+    "4": {
+      "samples": 25653,
+      "candidate_force_mae_n": 0.5199686288833618,
+      "candidate_force_rmse_n": 0.6991533637046814,
+      "base_force_mae_n": 0.7355705499649048,
+      "component_saturation_fraction": 0.028105874556582075
+    }
+  },
+  "rollout_epochs": 0,
+  "rollout_steps": 25,
+  "note": "Force metrics are not the acceptance gate; run held-out Isaac replay before PPO.",
+  "mass_conditioned": true,
+  "moving_mass_feature": {
+    "min_kg": 0.325,
+    "nominal_kg": 0.348,
+    "max_kg": 0.36,
+    "normalization_center_kg": 0.3425,
+    "normalization_scale_kg": 0.017499999999999988,
+    "normalization": "z=(moving_mass_kg-normalization_center_kg)/normalization_scale_kg",
+    "sampling": "one value per complete run; 5 equal bins per epoch"
+  },
+  "validation_by_moving_mass_kg": {
+    "0.325": {
+      "force_mae_n": 0.3527924716472626,
+      "force_rmse_n": 0.5316739082336426,
+      "component_saturation_fraction": 0.017746776342391968
+    },
+    "0.332": {
+      "force_mae_n": 0.35542309284210205,
+      "force_rmse_n": 0.5381752252578735,
+      "component_saturation_fraction": 0.018519334495067596
+    },
+    "0.339": {
+      "force_mae_n": 0.3586564362049103,
+      "force_rmse_n": 0.5458067059516907,
+      "component_saturation_fraction": 0.019291894510388374
+    },
+    "0.346": {
+      "force_mae_n": 0.3624011278152466,
+      "force_rmse_n": 0.5545434355735779,
+      "component_saturation_fraction": 0.01995408721268177
+    },
+    "0.348": {
+      "force_mae_n": 0.36356741189956665,
+      "force_rmse_n": 0.5572373867034912,
+      "component_saturation_fraction": 0.02019689232110977
+    },
+    "0.353": {
+      "force_mae_n": 0.36665108799934387,
+      "force_rmse_n": 0.5643500685691833,
+      "component_saturation_fraction": 0.020947376266121864
+    },
+    "0.360": {
+      "force_mae_n": 0.3713415563106537,
+      "force_rmse_n": 0.5751866102218628,
+      "component_saturation_fraction": 0.021521277725696564
+    }
+  }
+}

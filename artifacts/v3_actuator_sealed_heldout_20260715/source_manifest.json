@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "campaign_id": "v3_actuator_sealed_heldout_20260715",
+  "selection_policy": "Ten runs collected only after the candidate, run plans, code hashes, and final gates were frozen. All ten runs are one-use heldout and are forbidden for training or selection. The legacy selection source is only a nonempty builder anchor and is not part of this final evaluation.",
+  "force_label_status": "nominal_0p348kg_evaluation_label; moving mass remains rough and uncertain",
+  "sealed_contract": "artifacts/v3_actuator_sealed_heldout_20260715/sealed_contract.json",
+  "sources": [
+    {
+      "source_id": "legacy_selection_builder_anchor",
+      "role": "selection",
+      "regime": "reversal",
+      "path": "logs/v3_actuator_real/run3_reversal_20260713/data/serial.log",
+      "sha256": "8038bbbd7dc1124c218f90aec73b66aced9a5d7d397593c6739acb6810189c7d",
+      "expected_run_ids": [13001, 13002, 13003, 13004, 13005, 13006, 13007, 13008, 13009, 13010, 13011]
+    },
+    {
+      "source_id": "sealed_deadzone_heldout",
+      "role": "heldout",
+      "regime": "deadzone",
+      "path": "logs/v3_actuator_real/sealed_heldout_20260715/deadzone/serial.log",
+      "sha256": "6324b996058d9e1c7bcec5287fb37d07c36d623043762f41d508bca67fb5ebc3",
+      "expected_run_ids": [41001, 41002]
+    },
+    {
+      "source_id": "sealed_random_heldout",
+      "role": "heldout",
+      "regime": "random",
+      "path": "logs/v3_actuator_real/sealed_heldout_20260715/random/serial.log",
+      "sha256": "b17954cd7073a8b4171087b78b3911cdc8828b5d2867f3e06ac5bab272c8d29d",
+      "expected_run_ids": [42001, 42002]
+    },
+    {
+      "source_id": "sealed_reversal_heldout",
+      "role": "heldout",
+      "regime": "reversal",
+      "path": "logs/v3_actuator_real/sealed_heldout_20260715/reversal/serial.log",
+      "sha256": "99ce0a3fc7a9f59eccec1146fda92a997675733c5493d46cc9dce7589d303679",
+      "expected_run_ids": [43001, 43002]
+    },
+    {
+      "source_id": "sealed_coast_heldout",
+      "role": "heldout",
+      "regime": "coast",
+      "path": "logs/v3_actuator_real/sealed_heldout_20260715/coast/serial.log",
+      "sha256": "3d2734eaeb262ac0de1202f3fe805cd561ec52d4394b4cce9e24b6eb2468c485",
+      "expected_run_ids": [44001, 44002]
+    },
+    {
+      "source_id": "sealed_policy50_heldout",
+      "role": "heldout",
+      "regime": "policy50",
+      "path": "logs/v3_actuator_real/sealed_heldout_20260715/policy50/serial.log",
+      "sha256": "ecd0483ded301c9207ecd3d8432cceaf10659fdae0fc9f9b5b0d3487a74dc0ad",
+      "expected_run_ids": [45001, 45002]
+    }
+  ],
+  "rejected_sources": []
+}

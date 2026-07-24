@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "algorithm": "esp32_first_order_variable_dt_v1",
+  "equation": "alpha_t=dt_t/(tau_s+dt_t); filtered_t=filtered_prev+alpha_t*(raw_t-filtered_prev)",
+  "generated_at": "2026-07-12T00:20:03+07:00",
+  "sample_rate_hz": 500,
+  "policy_rate_hz": 50,
+  "encoder": {
+    "cart_counts_per_meter": 60000,
+    "pole_counts_per_revolution": 1600
+  },
+  "selected": {
+    "cart_velocity_filter_tau_s": 0.001,
+    "pole_velocity_filter_tau_s": 0.004
+  },
+  "reference": {
+    "kind": "offline_centered_local_polynomial_derivative",
+    "polynomial_order": 3,
+    "window_samples": 21,
+    "deployment_allowed": false
+  },
+  "candidate_grids_ms": {
+    "cart_integer_sweep": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+    "pole_coarse_sweep": [0, 5, 10, 15, 20, 25, 30, 40, 50],
+    "pole_fine_sweep": [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  },
+  "selection_evidence": {
+    "cart": {
+      "motion_runs": 24,
+      "selected_tau_ms": 1,
+      "selected_motion_rmse_m_s": 0.006262772,
+      "selected_observation_50hz_mae_m_s": 0.002317871,
+      "estimated_lag_ms": 2,
+      "peak_ratio": 1.028721,
+      "per_run_wins": "18/24",
+      "dropped_samples": 0,
+      "hard_fault_rows": 0,
+      "soft_override_rows": 0
+    },
+    "pole": {
+      "passive_motion_runs": 3,
+      "stationary_captures": 1,
+      "selected_tau_ms": 4,
+      "selected_motion_rmse_rad_s": 0.208077,
+      "selected_observation_50hz_mae_rad_s": 0.135849,
+      "estimated_lag_ms": 6,
+      "peak_ratio": 0.997404,
+      "dropped_samples": 0
+    }
+  },
+  "artifacts": [
+    {
+      "path": "runs/v3_lowpass/cart_extended_20260712_001125/serial.log",
+      "sha256": "789d293a91aef16be002e93d1e4bccba75aaace9793096ccdeebca5129c7db54"
+    },
+    {
+      "path": "runs/v3_lowpass/cart_extended_20260712_001125/campaign_summary.json",
+      "sha256": "e7c651cc3d6a93a9196648481c2ac4b35da202f7773b830b65dd5f83d4ac4e12"
+    },
+    {
+      "path": "runs/v3_lowpass/cart_extended_20260712_001125/fine_compare_0_1ms.json",
+      "sha256": "617218f3399b0463f0131c308991092f3cc2fa88ae076456e580b066d97cdd27"
+    },
+    {
+      "path": "runs/v3_lowpass/cart_extended_20260712_001125/integer_sweep_0_30ms.json",
+      "sha256": "dc29138f4a43c4f649ee588762d4510b6538194fa1378cd317dd8a0373a301ca"
+    },
+    {
+      "path": "runs/v3_lowpass/pole_campaign_20260712/filter_report.json",
+      "sha256": "fca7a7799cbef3b9ce0de9443da0f7a7c5d7028bad931614b0a0f6c99aabea0e"
+    },
+    {
+      "path": "runs/v3_lowpass/pole_campaign_20260712/fine_sweep_1_9ms.json",
+      "sha256": "16a592c172c8546879065f34750636dc35f9c4c9098c976aa69f0ff0071110a1"
+    },
+    {
+      "path": "runs/v3_lowpass/pole_campaign_20260712/stationary.log",
+      "sha256": "eb248c3a83193d7e14a2789177c71047dbb667c7b863a4c2ecfe50c97879dec4"
+    },
+    {
+      "path": "runs/v3_lowpass/pole_campaign_20260712/run1.log",
+      "sha256": "1fed6e806cf2574d5cac805033b2e9a776e68721c02007bd279dc4cd5858c52d"
+    },
+    {
+      "path": "runs/v3_lowpass/pole_campaign_20260712/run2.log",
+      "sha256": "cbfc98429fccf32bf1d977c5f206e6cadcb84af9f9b4cb29c00301292854254e"
+    },
+    {
+      "path": "runs/v3_lowpass/pole_campaign_20260712/run3_ccw.log",
+      "sha256": "b706be3789a8527d5a9de0b3daf5b424f3b616dca9aba8a2c26d9e689eea6d6c"
+    }
+  ]
+}

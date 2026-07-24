@@ -1,0 +1,145 @@
+{
+  "firmware_metadata": [
+    "V3_META,firmware=cartpole_direct_pwm_v3_v6_gpio_marker,schema=2,pwm_bits=10,pwm_hw_max=1023,pwm_right=910,pwm_left=-910,dead_right=198,dead_left=-170",
+    "V3_META,control_hz=500,policy_hz=50,zero_mode=coast,motor_sign=-1,cart_sign=1,pole_sign=-1",
+    "V3_META,host_marker_pin=27,host_marker_edge=rising"
+  ],
+  "baud": 921600,
+  "control_hz": 500,
+  "command_rate_hz_nominal": 50.0,
+  "pattern": [
+    0,
+    100,
+    0,
+    -80,
+    0
+  ],
+  "transitions": 120,
+  "seed": 2302,
+  "platform": "linux",
+  "python": "3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]",
+  "port": "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0",
+  "dry_run_zero_only": false,
+  "timeout_stress_every": 0,
+  "timeout_stress_pause_ms": 125.0,
+  "gpio_marker_chip": "",
+  "gpio_marker_line": null,
+  "analysis": {
+    "analysis_mode": "measurement",
+    "measurement_eligible": true,
+    "dry_run_protocol_gate_pass": null,
+    "count_total": 120,
+    "count_valid": 120,
+    "clock_alignment": {
+      "min_rtt_us": 2235,
+      "median_rtt_us": 4846.5,
+      "offset_start_us": 47780088912.5,
+      "offset_end_us": 47780089874.0,
+      "offset_drift_us": 961.5
+    },
+    "delay_comm_ms": {
+      "count": 120,
+      "median": 1.8830077590942382,
+      "mad": 0.25397912216186525,
+      "p10": 1.4667293571472169,
+      "p90": 2.232439572906494,
+      "p95": 2.2762215202331544,
+      "min": 1.2193102111816407,
+      "max": 2.5031683502197266
+    },
+    "delay_control_ms": {
+      "count": 120,
+      "median": 1.3984999999999999,
+      "mad": 0.49350000000000005,
+      "p10": 0.872,
+      "p90": 1.914,
+      "p95": 1.915,
+      "min": 0.849,
+      "max": 1.935
+    },
+    "delay_command_total_ms": {
+      "count": 120,
+      "median": 3.194310707092285,
+      "mad": 0.5386587142944337,
+      "p10": 2.4558462661743166,
+      "p90": 4.041305723571777,
+      "p95": 4.111433673858643,
+      "min": 2.1113102111816406,
+      "max": 4.362168350219727
+    },
+    "delay_gpio_total_ms": {
+      "count": 0,
+      "median": null,
+      "mad": null,
+      "p10": null,
+      "p90": null,
+      "p95": null,
+      "min": null,
+      "max": null
+    },
+    "by_pwm": {
+      "-80": {
+        "count": 24,
+        "median": 3.1791890144348143,
+        "mad": 0.4905758628845216,
+        "p10": 2.523684672546387,
+        "p90": 3.9798889984130854,
+        "p95": 4.097915058898926,
+        "min": 2.238880599975586,
+        "max": 4.257419792175293
+      },
+      "0": {
+        "count": 72,
+        "median": 3.168345703125,
+        "mad": 0.4838863983154298,
+        "p10": 2.514444581604004,
+        "p90": 4.045967393493653,
+        "p95": 4.099741613769531,
+        "min": 2.267281723022461,
+        "max": 4.199716094970703
+      },
+      "100": {
+        "count": 24,
+        "median": 3.3408630714416505,
+        "mad": 0.6410293312072755,
+        "p10": 2.3373074958801268,
+        "p90": 4.0326806297302245,
+        "p95": 4.094597777557373,
+        "min": 2.1113102111816406,
+        "max": 4.362168350219727
+      }
+    },
+    "by_direction": {
+      "negative": {
+        "count": 24,
+        "median": 3.1791890144348143,
+        "mad": 0.4905758628845216,
+        "p10": 2.523684672546387,
+        "p90": 3.9798889984130854,
+        "p95": 4.097915058898926,
+        "min": 2.238880599975586,
+        "max": 4.257419792175293
+      },
+      "zero": {
+        "count": 72,
+        "median": 3.168345703125,
+        "mad": 0.4838863983154298,
+        "p10": 2.514444581604004,
+        "p90": 4.045967393493653,
+        "p95": 4.099741613769531,
+        "min": 2.267281723022461,
+        "max": 4.199716094970703
+      },
+      "positive": {
+        "count": 24,
+        "median": 3.3408630714416505,
+        "mad": 0.6410293312072755,
+        "p10": 2.3373074958801268,
+        "p90": 4.0326806297302245,
+        "p95": 4.094597777557373,
+        "min": 2.1113102111816406,
+        "max": 4.362168350219727
+      }
+    }
+  }
+}

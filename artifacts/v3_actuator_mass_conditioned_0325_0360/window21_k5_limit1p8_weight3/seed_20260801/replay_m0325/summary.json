@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "executes_true_isaac_cartpole": true,
+  "task": "Isaac-Cartpole-Sim2Real-v3",
+  "evaluation_scope": "expanded_reused_heldout_diagnostic",
+  "heldout_used_for_training_or_filter_selection": true,
+  "promotion_eligible": false,
+  "mass_evaluation_mode": "mass_conditioned_support",
+  "artifact_training_mass_kg": 0.348,
+  "moving_mass_kg": 0.325,
+  "effective_cart_body_mass_kg": 0.17200000000000001,
+  "cart_component_mass_kg": 0.17200000000000001,
+  "belt_equivalent_mass_kg": 0.0,
+  "cart_mass_kg": 0.17200000000000001,
+  "pole_mass_kg": 0.153,
+  "physics_dt_s": 0.002,
+  "trace_dt_s": 0.002,
+  "trace_rate_hz": 500,
+  "policy_dt_s": 0.02,
+  "command_delay_steps": 2,
+  "kinematic_dataset": "/home/taileesin123/Documents/cartpole/cartpole-sim2real/artifacts/v3_actuator_kinematics_fresh_heldout_20260714/kinematic_dataset.npz",
+  "kinematic_dataset_sha256": "e4538eec571f92691895eace12a608355cfbf1d35e98cb31a99e630a91c8547b",
+  "artifact_dir": "/home/taileesin123/Documents/cartpole/cartpole-sim2real/artifacts/v3_actuator_mass_conditioned_0325_0360/window21_k5_limit1p8_weight3/seed_20260801",
+  "artifact_hashes": {
+    "artifact_manifest.json": "581abe2be91300a74c1a802920b463e43801a8e4f655a35965e8011ce5b2661f",
+    "base_model.json": "fc63f475e5b4ab9b96ce21901665020a402068cb7eed7254c8ce60d59d39d6b1",
+    "actuator_network.pt": "86174340c39c25f994bb54da69a00bd0858098ae712ef4380c5ac1852802ebda",
+    "actuator_scaler.pt": "c6bc5d08689bf03eee3a1036e57285679cdd7685eae2c5b82d1b4669d4ece434"
+  },
+  "run_ids": [
+    31001,
+    31002,
+    32001,
+    32002,
+    33001,
+    33002,
+    34001,
+    34002,
+    35001,
+    35002
+  ],
+  "mode": "base_plus_network",
+  "metrics": {
+    "samples": 12290,
+    "active_samples": 11290,
+    "pwm_match_fraction": 0.907567127746135,
+    "force_error_n": {
+      "all": {
+        "samples": 11290,
+        "mae": 0.3160635390268075,
+        "rmse": 0.5220251793754591,
+        "p90_abs": 0.8688700661253018,
+        "max_abs": 3.003365691986863
+      },
+      "right": {
+        "samples": 3724,
+        "mae": 0.4190497837062184,
+        "rmse": 0.6355275410711881,
+        "p90_abs": 1.1090445914050693,
+        "max_abs": 3.003365691986863
+      },
+      "left": {
+        "samples": 3763,
+        "mae": 0.3565055836933297,
+        "rmse": 0.5753809613953996,
+        "p90_abs": 0.9509969434768747,
+        "max_abs": 2.88976736661262
+      },
+      "zero": {
+        "samples": 3803,
+        "mae": 0.17519996046613182,
+        "rmse": 0.2931168502832584,
+        "p90_abs": 0.38257739333107665,
+        "max_abs": 2.3383272230299608
+      }
+    },
+    "runtime_saturation": {
+      "network_enabled": true,
+      "network_output_mode": "residual_correction",
+      "component_limit_n": 1.8,
+      "component_saturation_fraction": 0.004694419840566873,
+      "final_force_clamp_fraction": 0.0031886625332152346
+    },
+    "by_regime": {
+      "coast": {
+        "samples": 2240,
+        "pwm_match_fraction": 0.9848214285714286,
+        "force_error_n": {
+          "mae": 0.17178958085698368,
+          "rmse": 0.24433159928161563,
+          "p90_abs": 0.35725219573225614,
+          "max_abs": 1.5309290793783572
+        },
+        "cart_position_m": {
+          "mae": 0.0018552978762881723,
+          "rmse": 0.002091569341289524,
+          "p90_abs": 0.003033369779586792,
+          "max_abs": 0.004066666646394879
+        },
+        "cart_velocity_m_s": {
+          "mae": 0.007321388049843769,
+          "rmse": 0.013668455331797112,
+          "p90_abs": 0.018724173307418823,
+          "max_abs": 0.08826255798339844
+        },
+        "pole_angle_rad": {
+          "mae": 0.11879669522004167,
+          "rmse": 0.15502166094899072,
+          "p90_abs": 0.2788162867175504,
+          "max_abs": 0.4005530516253873
+        },
+        "pole_velocity_rad_s": {
+          "mae": 0.7610746438904469,
+          "rmse": 0.99934368033344,
+          "p90_abs": 1.8750122785568237,
+          "max_abs": 2.926525592803955
+        }
+      },
+      "deadzone": {
+        "samples": 1220,
+        "pwm_match_fraction": 0.9811475409836066,
+        "force_error_n": {
+          "mae": 0.07154167482270582,
+          "rmse": 0.09499866634595587,
+          "p90_abs": 0.16378622940539628,
+          "max_abs": 0.3445318634355359
+        },
+        "cart_position_m": {
+          "mae": 0.0024649623751026753,
+          "rmse": 0.002803133077175464,
+          "p90_abs": 0.003849966684356332,
+          "max_abs": 0.003999966662377119
+        },
+        "cart_velocity_m_s": {
+          "mae": 0.00402691479583892,
+          "rmse": 0.00603019798547577,
+          "p90_abs": 0.010249641723930836,
+          "max_abs": 0.021575744729489088
+        },
+        "pole_angle_rad": {
+          "mae": 0.02877641276414789,
+          "rmse": 0.040273844151243,
+          "p90_abs": 0.07461285591125488,
+          "max_abs": 0.08639359474182129
+        },
+        "pole_velocity_rad_s": {
+          "mae": 0.17555764867809093,
+          "rmse": 0.2884110804127521,
+          "p90_abs": 0.5341129956068471,
+          "max_abs": 1.3751712441444397
+        }
+      },
+      "policy50": {
+        "samples": 1980,
+        "pwm_match_fraction": 0.8898989898989899,
+        "force_error_n": {
+          "mae": 0.4597043786048136,
+          "rmse": 0.6422683481469408,
+          "p90_abs": 1.0643938767668164,
+          "max_abs": 2.837279374541458
+        },
+        "cart_position_m": {
+          "mae": 0.00584442691529745,
+          "rmse": 0.007509364299798144,
+          "p90_abs": 0.01303330110386014,
+          "max_abs": 0.01584999938495457
+        },
+        "cart_velocity_m_s": {
+          "mae": 0.041055415762401716,
+          "rmse": 0.0650469295636252,
+          "p90_abs": 0.10301045328378677,
+          "max_abs": 0.38805896043777466
+        },
+        "pole_angle_rad": {
+          "mae": 0.07308369264686582,
+          "rmse": 0.10204425026654233,
+          "p90_abs": 0.20027643838991363,
+          "max_abs": 0.25918132463564114
+        },
+        "pole_velocity_rad_s": {
+          "mae": 0.5611218810100603,
+          "rmse": 0.721015543271505,
+          "p90_abs": 1.1468103285878897,
+          "max_abs": 2.7516359793953598
+        }
+      },
+      "random": {
+        "samples": 4750,
+        "pwm_match_fraction": 0.8292631578947368,
+        "force_error_n": {
+          "mae": 0.3785196663787811,
+          "rmse": 0.607425325780201,
+          "p90_abs": 1.0390555282948082,
+          "max_abs": 3.003365691986863
+        },
+        "cart_position_m": {
+          "mae": 0.005698717588370384,
+          "rmse": 0.007748398055174634,
+          "p90_abs": 0.01361669972538948,
+          "max_abs": 0.016716700047254562
+        },
+        "cart_velocity_m_s": {
+          "mae": 0.033026616201901414,
+          "rmse": 0.054691910437285426,
+          "p90_abs": 0.0935445986688137,
+          "max_abs": 0.2942318543791771
+        },
+        "pole_angle_rad": {
+          "mae": 0.02806104583490333,
+          "rmse": 0.03908003399883274,
+          "p90_abs": 0.07461268106569487,
+          "max_abs": 0.1217365900622769
+        },
+        "pole_velocity_rad_s": {
+          "mae": 0.28878551204209996,
+          "rmse": 0.4266910488242508,
+          "p90_abs": 0.7479441687464714,
+          "max_abs": 1.7361978366971016
+        }
+      },
+      "reversal": {
+        "samples": 1100,
+        "pwm_match_fraction": 0.9545454545454546,
+        "force_error_n": {
+          "mae": 0.3528043329750643,
+          "rmse": 0.5741034556760302,
+          "p90_abs": 1.1040527633432522,
+          "max_abs": 2.1424654842014474
+        },
+        "cart_position_m": {
+          "mae": 0.005353271586120007,
+          "rmse": 0.007808002831725528,
+          "p90_abs": 0.014300035312771797,
+          "max_abs": 0.01871663425117731
+        },
+        "cart_velocity_m_s": {
+          "mae": 0.031929531891603836,
+          "rmse": 0.05902991324408826,
+          "p90_abs": 0.09176602959632874,
+          "max_abs": 0.3107936941087246
+        },
+        "pole_angle_rad": {
+          "mae": 0.08164927336570034,
+          "rmse": 0.09689583920271845,
+          "p90_abs": 0.1531524658203125,
+          "max_abs": 0.18064141273498535
+        },
+        "pole_velocity_rad_s": {
+          "mae": 0.5300567171986851,
+          "rmse": 0.676892433626466,
+          "p90_abs": 1.1499150395393372,
+          "max_abs": 2.0567848682403564
+        }
+      }
+    },
+    "trajectory_active": {
+      "cart_position_m": {
+        "mae": 0.004578617707908862,
+        "rmse": 0.006542625089089662,
+        "p90_abs": 0.013066666666418314,
+        "max_abs": 0.01871663425117731
+      },
+      "cart_velocity_m_s": {
+        "mae": 0.026094010675989803,
+        "rmse": 0.048795633886946715,
+        "p90_abs": 0.07628035545349121,
+        "max_abs": 0.38805896043777466
+      },
+      "pole_angle_rad": {
+        "mae": 0.05925790086129399,
+        "rmse": 0.0912514001635227,
+        "p90_abs": 0.14922571182250977,
+        "max_abs": 0.4005530516253873
+      },
+      "pole_velocity_rad_s": {
+        "mae": 0.4415236872648644,
+        "rmse": 0.6477242725707864,
+        "p90_abs": 1.080057054758072,
+        "max_abs": 2.926525592803955
+      },
+      "real_cart_velocity_span_m_s": 0.8683122098445892
+    },
+    "trajectory_first_0p5s_after_motion_start": {
+      "cart_position_m": {
+        "mae": 0.0021782398308270784,
+        "rmse": 0.0041885218797702356,
+        "p90_abs": 0.0038333311676979065,
+        "max_abs": 0.01786663383245468
+      },
+      "cart_velocity_m_s": {
+        "mae": 0.025945188352025143,
+        "rmse": 0.04743720092266788,
+        "p90_abs": 0.070391945540905,
+        "max_abs": 0.3107936941087246
+      },
+      "pole_angle_rad": {
+        "mae": 0.0595944305660937,
+        "rmse": 0.1041507843866249,
+        "p90_abs": 0.15707952180971343,
+        "max_abs": 0.4005530516253873
+      },
+      "pole_velocity_rad_s": {
+        "mae": 0.39857467153394044,
+        "rmse": 0.6279901208929215,
+        "p90_abs": 0.9890531450510025,
+        "max_abs": 2.6788993958030005
+      }
+    }
+  },
+  "accepted_for_ppo": false,
+  "api_references": [
+    "isaaclab_api_md/06-isaaclab.envs.md",
+    "isaaclab_api_md/03-isaaclab.assets.md",
+    "isaaclab_api_md/14-isaaclab.envs.mdp.md"
+  ]
+}

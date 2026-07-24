@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this metadata."
+title: "Cartpole Sim2Real V3: Direct-PWM Control-Oriented Digital Twin"
+type: software
+authors:
+  - family-names: "Le"
+    given-names: "Thanh Tai"
+repository-code: "https://github.com/taileesin-2k6/cartpole-sim2real-v3"
+url: "https://github.com/taileesin-2k6/cartpole-sim2real-v3"
+license: MIT
+version: 0.1.0
+date-released: 2026-07-24
+keywords:
+  - reinforcement learning
+  - sim-to-real
+  - digital twin
+  - cartpole
+  - Isaac Lab
+  - ESP32
+  - PWM
+

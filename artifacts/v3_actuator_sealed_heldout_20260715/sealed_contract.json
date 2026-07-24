@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "campaign_id": "v3_actuator_sealed_heldout_20260715",
+  "sealed_at": "2026-07-15T11:52:14+07:00",
+  "status": "sealed_before_real_collection",
+  "purpose": "One-use final promotion evaluation of the frozen V3 mass-conditioned actuator candidate",
+  "anti_leakage_contract": {
+    "candidate_frozen_before_collection": true,
+    "collection_plans_frozen_before_collection": true,
+    "real_logs_must_not_be_used_for_training_or_candidate_selection": true,
+    "model_metrics_must_not_be inspected_before_the_single_final_gate": true,
+    "final_gate_runs_exactly_once": true,
+    "a_failed_gate_does_not_authorize_tuning_and_rerunning_on_this_campaign": true
+  },
+  "hardware_contract": {
+    "firmware": "cartpole_direct_pwm_v3_v6_gpio_marker",
+    "firmware_sha256": "3169863f62bf3d5945cf7005c32ccb3bcfccdd4448ecae50f7d6f449537320a0",
+    "control_hz": 500,
+    "policy_hz": 50,
+    "pwm_limit": 910,
+    "cart_counts_per_m": 60000,
+    "firmware_soft_limit_counts": 12000,
+    "firmware_hard_limit_counts": 13200,
+    "acquisition_motion_stop_counts": 6000,
+    "acquisition_abort_counts": 8400,
+    "recenter_threshold_counts": 600,
+    "settle_after_recenter_s": 3.0,
+    "pole_start_state": "downward_and_manually_still_before_each_regime; untouched between runs unless collector recenters"
+  },
+  "frozen_code_sha256": {
+    "collect_direct_pwm.py": "fa24dfa39201763a484ccb9536ea7a3558bdfbdb18140faa5de7a5b3da4cd871",
+    "collect_cart_lowpass.py": "70b1c0553ad4daba594b1ece2ef5cd99bafc85b84d4dd3b63851fa4ae13b6561",
+    "prepare_actuator_kinematic_dataset.py": "a5f62a2411e4197a17abe351e865c42429477020f89e213fcf18341e060dce16",
+    "replay_actuator_in_isaac.py": "7c710e830045a497af7391c5b252def35ce60197c74189987d9961c90cdce3b5",
+    "evaluate_actuator_final_gates.py": "6f0162565fc7fc98635cf5ffbf9aaec69ea709b3492cfddd96ca4bca8fd10515"
+  },
+  "frozen_candidate": {
+    "path": "artifacts/v3_actuator_mass_conditioned_0325_0360/window21_k5_limit1p8_weight3/seed_20260801",
+    "network_sha256": "86174340c39c25f994bb54da69a00bd0858098ae712ef4380c5ac1852802ebda",
+    "scaler_sha256": "c6bc5d08689bf03eee3a1036e57285679cdd7685eae2c5b82d1b4669d4ece434",
+    "manifest_sha256": "581abe2be91300a74c1a802920b463e43801a8e4f655a35965e8011ce5b2661f",
+    "filter_window": 21,
+    "filter_order": 3,
+    "base_velocity_damping_n_per_m_s": 5.0,
+    "residual_limit_n": 1.8,
+    "moving_mass_nominal_kg": 0.348,
+    "moving_mass_support_kg": [0.325, 0.360]
+  },
+  "collection_seed": 20260715,
+  "runs": [
+    {
+      "regime": "deadzone",
+      "run_id_base": 41000,
+      "plans": [
+        "deadzone_expanded_near_right_10_pwm_196",
+        "deadzone_expanded_near_left_10_pwm_168"
+      ]
+    },
+    {
+      "regime": "random",
+      "run_id_base": 42000,
+      "plans": ["low_block_3", "very_high_block_2"]
+    },
+    {
+      "regime": "reversal",
+      "run_id_base": 43000,
+      "plans": ["same_low", "cross_medium_strong_to_extreme"]
+    },
+    {
+      "regime": "coast",
+      "run_id_base": 44000,
+      "plans": ["coast_low", "coast_high"]
+    },
+    {
+      "regime": "policy50",
+      "run_id_base": 45000,
+      "plans": ["policy50_block_3", "policy50_block_6"]
+    }
+  ],
+  "replay_contract": {
+    "input": "pwm_applied",
+    "input_rate_hz": 500,
+    "required_pwm_match_fraction": 1.0,
+    "moving_mass_kg": 0.348,
+    "fidelity_warmup_excluded_steps": 100
+  },
+  "gate_contract": {
+    "reversal_max_error_ms": 20.0,
+    "near_zero_candidate_force_p90_must_not_exceed_real": true,
+    "near_zero_candidate_mae_must_not_exceed_base": true,
+    "overall_candidate_force_mae_must_not_exceed_base": true,
+    "maximum_per_regime_force_mae_ratio": 1.10,
+    "trajectory_candidate_mae_must_be_within_base_ratio": 1.10,
+    "maximum_residual_saturation_fraction": 0.05,
+    "maximum_force_clamp_fraction": 0.05,
+    "required_regimes": ["coast", "deadzone", "policy50", "random", "reversal"]
+  }
+}

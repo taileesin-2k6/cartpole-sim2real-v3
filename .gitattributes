@@ -1,0 +1,11 @@
+* text=auto
+*.ino text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.pt binary
+
+# Evidence hashes are byte-level contracts. Never normalize their line endings.
+logs/v3_command_delay_usb_final/** -text
+runs/v3_lowpass/** -text

@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "evaluation_scope": "nominal_0p348kg_expanded_untouched_heldout_500hz",
+  "heldout_used_for_training_or_selection": false,
+  "promotion_eligible": true,
+  "fidelity_warmup_excluded_steps": 100,
+  "reversal_timing": {
+    "definition": "cart_velocity_zero_crossing_response_latency_after_each_applied_pwm_reversal",
+    "trace_resolution_ms": 2.0,
+    "minimum_real_velocity_m_s": 0.025,
+    "search_window_ms": 300.0,
+    "command_alignment_search_ms": 20.0,
+    "gate_limit_ms": 20.0,
+    "eligible_events": 4,
+    "matched_events": 4,
+    "unmatched_events": 0,
+    "mean_abs_error_ms": 4.625953164513239,
+    "max_abs_error_ms": 7.182982309099639,
+    "events_within_limit": 4,
+    "gate_pass": true,
+    "events": [
+      {
+        "run_id": 43001,
+        "real_reversal_time_s": 0.592,
+        "sim_reversal_time_s": 0.592,
+        "old_pwm": 220,
+        "new_pwm": -200,
+        "real_crossing_time_s": 0.6160157212434167,
+        "sim_crossing_time_s": 0.6180658944541307,
+        "signed_error_ms": 2.0501732107139903
+      },
+      {
+        "run_id": 43001,
+        "real_reversal_time_s": 1.37,
+        "sim_reversal_time_s": 1.37,
+        "old_pwm": -200,
+        "new_pwm": 220,
+        "real_crossing_time_s": 1.4020006478548444,
+        "sim_crossing_time_s": 1.3948176655457447,
+        "signed_error_ms": -7.182982309099639
+      },
+      {
+        "run_id": 43002,
+        "real_reversal_time_s": 0.316,
+        "sim_reversal_time_s": 0.316,
+        "old_pwm": 510,
+        "new_pwm": -910,
+        "real_crossing_time_s": 0.33320311687435394,
+        "sim_crossing_time_s": 0.33883473817785026,
+        "signed_error_ms": 5.631621303496315
+      },
+      {
+        "run_id": 43002,
+        "real_reversal_time_s": 0.804,
+        "sim_reversal_time_s": 0.804,
+        "old_pwm": -490,
+        "new_pwm": 910,
+        "real_crossing_time_s": 0.8230252517445218,
+        "sim_crossing_time_s": 0.8266642875792648,
+        "signed_error_ms": 3.6390358347430096
+      }
+    ]
+  },
+  "base_reversal_timing_diagnostic": {
+    "definition": "cart_velocity_zero_crossing_response_latency_after_each_applied_pwm_reversal",
+    "trace_resolution_ms": 2.0,
+    "minimum_real_velocity_m_s": 0.025,
+    "search_window_ms": 300.0,
+    "command_alignment_search_ms": 20.0,
+    "gate_limit_ms": 20.0,
+    "eligible_events": 4,
+    "matched_events": 4,
+    "unmatched_events": 0,
+    "mean_abs_error_ms": 7.1280697728933475,
+    "max_abs_error_ms": 8.183131628421659,
+    "events_within_limit": 4,
+    "gate_pass": true,
+    "events": [
+      {
+        "run_id": 43001,
+        "real_reversal_time_s": 0.592,
+        "sim_reversal_time_s": 0.592,
+        "old_pwm": 220,
+        "new_pwm": -200,
+        "real_crossing_time_s": 0.6160157212434167,
+        "sim_crossing_time_s": 0.6080840337779345,
+        "signed_error_ms": -7.931687465482229
+      },
+      {
+        "run_id": 43001,
+        "real_reversal_time_s": 1.37,
+        "sim_reversal_time_s": 1.37,
+        "old_pwm": -200,
+        "new_pwm": 220,
+        "real_crossing_time_s": 1.4020006478548444,
+        "sim_crossing_time_s": 1.3942175708895264,
+        "signed_error_ms": -7.783076965317992
+      },
+      {
+        "run_id": 43002,
+        "real_reversal_time_s": 0.316,
+        "sim_reversal_time_s": 0.316,
+        "old_pwm": 510,
+        "new_pwm": -910,
+        "real_crossing_time_s": 0.33320311687435394,
+        "sim_crossing_time_s": 0.3413862485027756,
+        "signed_error_ms": 8.183131628421659
+      },
+      {
+        "run_id": 43002,
+        "real_reversal_time_s": 0.804,
+        "sim_reversal_time_s": 0.804,
+        "old_pwm": -490,
+        "new_pwm": 910,
+        "real_crossing_time_s": 0.8230252517445218,
+        "sim_crossing_time_s": 0.8276396347768733,
+        "signed_error_ms": 4.61438303235151
+      }
+    ]
+  },
+  "near_zero_force": {
+    "definition": "deadzone_regime_below_static_breakaway_and_nearly_stationary_real_cart",
+    "samples": 1214,
+    "maximum_real_velocity_m_s": 0.025,
+    "real_abs_force_p90_n": 0.3248576541105287,
+    "base_abs_force_p90_n": 0.00929878568276763,
+    "candidate_abs_force_p90_n": 0.05196974202990533,
+    "base_force_mae_n": 0.13911883722764226,
+    "candidate_force_mae_n": 0.14043625043209632,
+    "candidate_does_not_exceed_real_p90": true,
+    "candidate_does_not_regress_force_mae": false,
+    "gate_basis": "candidate_p90_absolute_force_does_not_exceed_observed_real_p90_and_force_mae_does_not_regress",
+    "gate_pass": false
+  },
+  "pwm_alignment": {
+    "required_input_contract": "applied_pwm_500hz",
+    "observed_input_contracts": [
+      "applied_pwm_500hz"
+    ],
+    "samples": 11312,
+    "match_fraction": 1.0,
+    "match_fraction_by_regime": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0
+    },
+    "gate_pass": true
+  },
+  "fidelity": {
+    "required_regime_codes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "observed_regime_codes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "base_force_mae_n": 0.4958040342861078,
+    "candidate_force_mae_n": 0.4004843534713276,
+    "overall_force_improves": true,
+    "maximum_regime_force_mae_ratio": 1.1,
+    "by_regime": {
+      "0": {
+        "samples": 2168,
+        "base_force_mae_n": 0.17082343303155148,
+        "candidate_force_mae_n": 0.15217168230375103,
+        "maximum_allowed_candidate_force_mae_n": 0.19790577633470666,
+        "gate_pass": true
+      },
+      "1": {
+        "samples": 1223,
+        "base_force_mae_n": 0.13968079135006325,
+        "candidate_force_mae_n": 0.14137709811654,
+        "maximum_allowed_candidate_force_mae_n": 0.1636488704850696,
+        "gate_pass": true
+      },
+      "2": {
+        "samples": 1981,
+        "base_force_mae_n": 0.738281017120372,
+        "candidate_force_mae_n": 0.5734353337568253,
+        "maximum_allowed_candidate_force_mae_n": 0.8221091188324092,
+        "gate_pass": true
+      },
+      "3": {
+        "samples": 3715,
+        "base_force_mae_n": 0.7356182002644418,
+        "candidate_force_mae_n": 0.5802404370607255,
+        "maximum_allowed_candidate_force_mae_n": 0.8191800202908861,
+        "gate_pass": true
+      },
+      "4": {
+        "samples": 1225,
+        "base_force_mae_n": 0.3071021077771061,
+        "candidate_force_mae_n": 0.27380704890808427,
+        "maximum_allowed_candidate_force_mae_n": 0.34781231855481676,
+        "gate_pass": true
+      }
+    },
+    "trajectory": {
+      "cart_position_m": {
+        "base_mae": 0.006403231640624696,
+        "candidate_mae": 0.005529861000044847,
+        "maximum_allowed_candidate_mae": 0.007543554804687167,
+        "gate_pass": true
+      },
+      "cart_velocity_m_s": {
+        "base_mae": 0.03412984026244046,
+        "candidate_mae": 0.024835186470458917,
+        "maximum_allowed_candidate_mae": 0.04254282428868451,
+        "gate_pass": true
+      },
+      "pole_angle_rad": {
+        "base_mae": 0.05750114303589509,
+        "candidate_mae": 0.05823878326308208,
+        "maximum_allowed_candidate_mae": 0.0682512573394846,
+        "gate_pass": true
+      },
+      "pole_velocity_rad_s": {
+        "base_mae": 0.4385136140949675,
+        "candidate_mae": 0.435891171651593,
+        "maximum_allowed_candidate_mae": 0.5323649755044643,
+        "gate_pass": true
+      }
+    },
+    "gate_pass": true
+  },
+  "saturation": {
+    "maximum_fraction": 0.05,
+    "component_saturation_fraction": 0.029674166020170676,
+    "final_force_clamp_fraction": 0.020461598138091543,
+    "gate_pass": true
+  },
+  "diagnostic_gate_pass": false,
+  "accepted_for_ppo": false,
+  "base_csv": "/home/taileesin123/Documents/cartpole/cartpole-sim2real/runs/v3_actuator_sealed_heldout_20260715/base_m0348/replay_samples.csv",
+  "candidate_csv": "/home/taileesin123/Documents/cartpole/cartpole-sim2real/runs/v3_actuator_sealed_heldout_20260715/candidate_m0348/replay_samples.csv"
+}

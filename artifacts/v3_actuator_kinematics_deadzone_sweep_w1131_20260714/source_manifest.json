@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "campaign_id": "v3_actuator_deadzone_fixed_sweep_window_selection_20260714",
+  "selection_policy": "Replace every old deadzone source with the 2026-07-14 fixed PWM sweep. Hold out whole, evenly distributed deadzone runs and one whole run from every random authority band. Never force sub-breakaway labels to zero: measured acceleration remains the force-label source. Reversal, coast, and policy50 retain their independent heldout campaigns. These heldout runs are opened for window selection and therefore are diagnostic, not promotion eligible.",
+  "force_label_status": "nominal_0p348kg_approved_by_user_for_residual_training; mass remains rough and uncertain",
+  "sources": [
+    {
+      "source_id": "deadzone_fixed_sweep_selection",
+      "role": "selection",
+      "regime": "deadzone",
+      "path": "logs/v3_actuator_real/deadzone_fixed_sweep_20260714/serial.log",
+      "sha256": "930e0da13db7d451d139a333f6755065dfb9a57a687d9a5888b20fe3c63483b9",
+      "exclude_run_ids": [28005, 28006, 28015, 28016, 28025, 28026, 28035, 28036, 28048, 28049, 28059, 28060, 28065, 28066, 28071, 28072, 28083, 28084, 28093, 28094],
+      "expected_run_ids": [28001, 28002, 28003, 28004, 28007, 28008, 28009, 28010, 28011, 28012, 28013, 28014, 28017, 28018, 28019, 28020, 28021, 28022, 28023, 28024, 28027, 28028, 28029, 28030, 28031, 28032, 28033, 28034, 28037, 28038, 28039, 28040, 28041, 28042, 28043, 28044, 28045, 28046, 28047, 28050, 28051, 28052, 28053, 28054, 28055, 28056, 28057, 28058, 28061, 28062, 28063, 28064, 28067, 28068, 28069, 28070, 28073, 28074, 28075, 28076, 28077, 28078, 28079, 28080, 28081, 28082, 28085, 28086, 28087, 28088, 28089, 28090, 28091, 28092, 28095, 28096, 28097, 28098, 28099, 28100]
+    },
+    {
+      "source_id": "balanced_random_selection",
+      "role": "selection",
+      "regime": "random",
+      "path": "logs/v3_actuator_real/run2_balanced_20260713/data/serial.log",
+      "sha256": "703412b030a2ba72382a73026b08d478e5a9fdc0baf87ba5a71f026559c35a40",
+      "exclude_run_ids": [12003, 12008, 12012, 12016],
+      "expected_run_ids": [12001, 12002, 12004, 12005, 12006, 12007, 12009, 12010, 12011, 12013, 12014, 12015, 12017]
+    },
+    {
+      "source_id": "reversal_selection",
+      "role": "selection",
+      "regime": "reversal",
+      "path": "logs/v3_actuator_real/run3_reversal_20260713/data/serial.log",
+      "sha256": "8038bbbd7dc1124c218f90aec73b66aced9a5d7d397593c6739acb6810189c7d",
+      "expected_run_ids": [13001, 13002, 13003, 13004, 13005, 13006, 13007, 13008, 13009, 13010, 13011]
+    },
+    {
+      "source_id": "coast_selection",
+      "role": "selection",
+      "regime": "coast",
+      "path": "logs/v3_actuator_real/run4_coast_20260713/data/serial.log",
+      "sha256": "dfd4798e03c704f3ee0a864e5ebd3312e09f5fd913ee7ed8b834045dd68732a1",
+      "expected_run_ids": [14001, 14002, 14003, 14004, 14005, 14006]
+    },
+    {
+      "source_id": "policy50_selection",
+      "role": "selection",
+      "regime": "policy50",
+      "path": "logs/v3_actuator_real/run5_policy50_selection_20260713_v2/data/serial.log",
+      "sha256": "dddcd2797ffd574491f0a2bb0e0a017caeb6d663a59f06a12c674ffe9f697270",
+      "expected_run_ids": [15101, 15102, 15103, 15104, 15105, 15106]
+    },
+    {
+      "source_id": "reversal_matrix_selection_v2_guarded",
+      "role": "selection",
+      "regime": "reversal",
+      "path": "logs/v3_actuator_real/reversal_matrix_selection_20260713_v2_guarded/data/serial.log",
+      "sha256": "cf251c661a81837b9e93f4529fde787f5fbf9d02efbbc888686262ab1b6ea154",
+      "exclude_run_ids": [23000, 23009],
+      "expected_run_ids": [23001, 23002, 23003, 23004, 23005, 23006, 23007, 23008, 23010, 23011, 23012, 23013, 23014, 23015, 23016, 23017, 23018, 23019, 23020, 23021, 23022, 23023, 23024, 23025, 23026, 23027, 23028, 23029, 23030, 23031, 23032, 23033, 23034, 23035, 23036]
+    },
+    {
+      "source_id": "reversal_high_high_short_patch",
+      "role": "selection",
+      "regime": "reversal",
+      "path": "logs/v3_actuator_real/reversal_matrix_selection_20260713_v2_patch_high_high_short/data/serial.log",
+      "sha256": "70bc3496652aaa88ba5d73b30e0d62ed1df935a60e9554ed91377194dc1e62f7",
+      "exclude_run_ids": [23200],
+      "expected_run_ids": [23201, 23202]
+    },
+    {
+      "source_id": "coast_selection_v2",
+      "role": "selection",
+      "regime": "coast",
+      "path": "logs/v3_actuator_real/coast_selection_20260713_v2/data/serial.log",
+      "sha256": "74786776b1461b86844f7d7aeeca6e298fdda62e7792975eb8afcfdd501b9b04",
+      "exclude_run_ids": [24000],
+      "expected_run_ids": [24001, 24002, 24003, 24004, 24005, 24006]
+    },
+    {
+      "source_id": "coast_expanded_selection_main",
+      "role": "selection",
+      "regime": "coast",
+      "path": "logs/v3_actuator_real/coast_expanded_selection_20260714/data/serial.log",
+      "sha256": "b5be33a80f4edaedf9bccc3ab44fb55e205f9cb6097a9f5243c8038a3c86de18",
+      "exclude_run_ids": [25000, 25007, 25008, 25011, 25016, 25018, 25020, 25023, 25027, 25029],
+      "expected_run_ids": [25001, 25002, 25003, 25004, 25005, 25006, 25009, 25010, 25012, 25013, 25014, 25015, 25017, 25019, 25021, 25022, 25024, 25025, 25026, 25028, 25030, 25031, 25032, 25033, 25034, 25035, 25036]
+    },
+    {
+      "source_id": "coast_expanded_selection_patch",
+      "role": "selection",
+      "regime": "coast",
+      "path": "logs/v3_actuator_real/coast_expanded_selection_20260714_patch/data/serial.log",
+      "sha256": "e587620532862a8c677cec2407b30beea632fc023bd1be41a20da14616f2507a",
+      "exclude_run_ids": [26000],
+      "expected_run_ids": [26001, 26002, 26003, 26004, 26005, 26006, 26007, 26008, 26009]
+    },
+    {
+      "source_id": "policy50_expanded_selection",
+      "role": "selection",
+      "regime": "policy50",
+      "path": "logs/v3_actuator_real/policy50_expanded_selection_20260714/data/serial.log",
+      "sha256": "3ce962cbf3b86d8328c49dcc45a96b2306c3f98193e0622f4eca85af7e230856",
+      "exclude_run_ids": [27000],
+      "expected_run_ids": [27001, 27002, 27003, 27004, 27005, 27006, 27007, 27008, 27009, 27010, 27011, 27012, 27013, 27014, 27015, 27016]
+    },
+    {
+      "source_id": "deadzone_fixed_sweep_heldout",
+      "role": "heldout",
+      "regime": "deadzone",
+      "path": "logs/v3_actuator_real/deadzone_fixed_sweep_20260714/serial.log",
+      "sha256": "930e0da13db7d451d139a333f6755065dfb9a57a687d9a5888b20fe3c63483b9",
+      "exclude_run_ids": [28001, 28002, 28003, 28004, 28007, 28008, 28009, 28010, 28011, 28012, 28013, 28014, 28017, 28018, 28019, 28020, 28021, 28022, 28023, 28024, 28027, 28028, 28029, 28030, 28031, 28032, 28033, 28034, 28037, 28038, 28039, 28040, 28041, 28042, 28043, 28044, 28045, 28046, 28047, 28050, 28051, 28052, 28053, 28054, 28055, 28056, 28057, 28058, 28061, 28062, 28063, 28064, 28067, 28068, 28069, 28070, 28073, 28074, 28075, 28076, 28077, 28078, 28079, 28080, 28081, 28082, 28085, 28086, 28087, 28088, 28089, 28090, 28091, 28092, 28095, 28096, 28097, 28098, 28099, 28100],
+      "expected_run_ids": [28005, 28006, 28015, 28016, 28025, 28026, 28035, 28036, 28048, 28049, 28059, 28060, 28065, 28066, 28071, 28072, 28083, 28084, 28093, 28094]
+    },
+    {
+      "source_id": "balanced_random_heldout_by_run",
+      "role": "heldout",
+      "regime": "random",
+      "path": "logs/v3_actuator_real/run2_balanced_20260713/data/serial.log",
+      "sha256": "703412b030a2ba72382a73026b08d478e5a9fdc0baf87ba5a71f026559c35a40",
+      "exclude_run_ids": [12001, 12002, 12004, 12005, 12006, 12007, 12009, 12010, 12011, 12013, 12014, 12015, 12017],
+      "expected_run_ids": [12003, 12008, 12012, 12016]
+    },
+    {
+      "source_id": "policy50_heldout",
+      "role": "heldout",
+      "regime": "policy50",
+      "path": "logs/v3_actuator_real/run6_policy50_heldout_20260713/data/serial.log",
+      "sha256": "40741af1110cf52dab39cc1c0dceffd568fb5197d806f81c059aa615c7d7ba01",
+      "expected_run_ids": [16001, 16002, 16003, 16004, 16005, 16006]
+    },
+    {
+      "source_id": "reversal_heldout",
+      "role": "heldout",
+      "regime": "reversal",
+      "path": "logs/v3_actuator_real/heldout_reversal_20260713/serial.log",
+      "sha256": "f4e89f5007d2c8b7ae3fef64dd10a28252a49b2bbdb660259beae1330cf2f6fd",
+      "expected_run_ids": [18001, 18002, 18003, 18004, 18005, 18006, 18007, 18008, 18009, 18010, 18011]
+    },
+    {
+      "source_id": "coast_heldout",
+      "role": "heldout",
+      "regime": "coast",
+      "path": "logs/v3_actuator_real/heldout_coast_20260713/serial.log",
+      "sha256": "eec2d2a2948e34da7b15947fb639aae612cbb7c97b191d6d888e682e61c842fc",
+      "expected_run_ids": [19001, 19002, 19003, 19004, 19005, 19006]
+    }
+  ],
+  "rejected_sources": [
+    {
+      "path": "logs/v3_actuator_real/selection_pilot_20260713_164800/run_10001_deadzone.log",
+      "sha256": "3bab34aa00e9e70cb2c0186e39ec1b2f70225cb201b444d2fb76806c78bf1c24",
+      "reason": "superseded_by_20260714_fixed_sweep; older deadzone acquisition did not cover the sub-breakaway region from zero"
+    },
+    {
+      "path": "logs/v3_actuator_real/heldout_deadzone_20260713_v2_power_on/serial.log",
+      "sha256": "5ab461f2fc37a826acf92d89318211aa7e05f86dcad13c8e67c671a680a3318b",
+      "reason": "superseded_by_whole-run heldout split from the 20260714 fixed sweep"
+    },
+    {
+      "path": "logs/v3_actuator_real/coast_expanded_selection_20260714/data/serial.log",
+      "run_ids": [25000, 25007, 25008, 25011, 25016, 25018, 25020, 25023, 25027, 25029],
+      "reason": "run_25000_stationary_motor_disabled; nine original drive segments stopped at the 4cm transition guard before the collector semantics fix"
+    },
+    {
+      "path": "logs/v3_actuator_real/coast_expanded_selection_20260714_patch/data/serial.log",
+      "run_ids": [26000],
+      "reason": "stationary motor-disabled commissioning rows"
+    },
+    {
+      "path": "logs/v3_actuator_real/policy50_expanded_selection_20260714/data/serial.log",
+      "run_ids": [27000],
+      "reason": "stationary motor-disabled commissioning rows"
+    },
+    {
+      "path": "logs/v3_actuator_real/reversal_matrix_selection_20260713_v2_guarded/data/serial.log",
+      "run_ids": [23000, 23009],
+      "reason": "run_23000_stationary_motor_disabled; run_23009_high_to_high_stopped_at_10cm_guard"
+    },
+    {
+      "path": "logs/v3_actuator_real/reversal_matrix_selection_20260713_v2_patch_high_high_1/data/serial.log",
+      "sha256": "812899a3a91f92b203e2aa30df03482ff6d4a6b111fdcd2e5c64367047bc47fa",
+      "reason": "entire_motion_patch_rejected_high_to_high_stopped_at_10cm_guard"
+    },
+    {
+      "path": "logs/v3_actuator_real/heldout_deadzone_20260713/serial.log",
+      "sha256": "22482d35f0b0c4e77d1fcf75b9884f407ca17094cff5e1f4584aee381b3114ea",
+      "reason": "motor_power_switch_was_off_no_cart_motion"
+    }
+  ]
+}

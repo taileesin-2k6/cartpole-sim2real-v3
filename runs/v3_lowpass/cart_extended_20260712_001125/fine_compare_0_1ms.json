@@ -1,0 +1,31 @@
+{
+  "algorithm": "esp32_first_order_variable_dt_v1",
+  "reference": "offline_centered_local_polynomial_order3_window21",
+  "selection_rule": "smallest tau with lag<=20ms and RMSE<=1.15*minimum",
+  "stationary_encoder_note": "raw cart count was inspected independently; zero count changes make all tau noise metrics equal",
+  "metrics": [
+    {
+      "tau_ms": 0,
+      "stationary_rms_m_s": 0.0,
+      "stationary_abs_peak_m_s": 0.0,
+      "stationary_false_sign_changes": 0,
+      "motion_mae_m_s": 0.002375802625556354,
+      "motion_rmse_m_s": 0.0063717460204704,
+      "observation_50hz_mae_m_s": 0.0024653836956040854,
+      "estimated_lag_ms": 0.0,
+      "peak_ratio": 1.047812394870539
+    },
+    {
+      "tau_ms": 1,
+      "stationary_rms_m_s": 0.0,
+      "stationary_abs_peak_m_s": 0.0,
+      "stationary_false_sign_changes": 0,
+      "motion_mae_m_s": 0.0022325960601759834,
+      "motion_rmse_m_s": 0.006262771866317177,
+      "observation_50hz_mae_m_s": 0.0023178713285619606,
+      "estimated_lag_ms": 2.0,
+      "peak_ratio": 1.028721475444223
+    }
+  ],
+  "recommended_cart_tau_ms": 0
+}

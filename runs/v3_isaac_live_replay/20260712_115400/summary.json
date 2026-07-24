@@ -1,0 +1,43 @@
+{
+  "samples_500hz": 31448,
+  "policy_samples_50hz": 3144,
+  "gaps": 0,
+  "safety": "STOP/DISABLE; passive PWM=0 only",
+  "scope": "actual v3 observation estimator replay; not PhysX dynamics equivalence",
+  "initial_pose": {
+    "cart_pos_m": 0.0,
+    "pole_angle_rad": 3.1415927410125732
+  },
+  "error_metrics_50hz_every_10th_tick": {
+    "cart_pos_m": {
+      "mae": 4.303830581808463e-09,
+      "rmse": 1.1577601538105287e-08,
+      "p95_abs": 3.348035812478223e-08,
+      "max_abs": 3.7998390198246135e-08
+    },
+    "pole_angle_rad": {
+      "mae": 1.8196152849409134e-07,
+      "rmse": 2.072958483464474e-07,
+      "p95_abs": 2.7134704572162605e-07,
+      "max_abs": 5.259521485001528e-07
+    },
+    "cart_vel_m_s": {
+      "mae": 1.4877249858530694e-06,
+      "rmse": 1.4096060350509453e-05,
+      "p95_abs": 1.0238817214902607e-06,
+      "max_abs": 0.0002964571548461914
+    },
+    "pole_vel_rad_s": {
+      "mae": 3.848310909263318e-06,
+      "rmse": 3.5358870256288435e-05,
+      "p95_abs": 5.2005303382840484e-06,
+      "max_abs": 0.0010948996383666199
+    }
+  },
+  "real_dt_us": {
+    "min": 2000,
+    "median": 2000,
+    "p95": 2000,
+    "max": 2006
+  }
+}

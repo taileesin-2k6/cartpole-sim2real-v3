@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "status": "user_approved_mass_conditioning_support",
+  "approved_at_local_date": "2026-07-15",
+  "moving_mass_min_kg": 0.325,
+  "moving_mass_nominal_kg": 0.348,
+  "moving_mass_max_kg": 0.360,
+  "moving_mass_nominal_status": "rough_provisional_not_direct_metrology",
+  "pole_mass_kg": 0.153,
+  "separate_belt_mass_offset_kg": 0.0,
+  "historical_belt_mass_estimate_not_applied_separately_kg": 0.005,
+  "cart_body_mass_min_kg": 0.172,
+  "cart_body_mass_nominal_kg": 0.195,
+  "cart_body_mass_max_kg": 0.207,
+  "identity": "moving_mass = isaac_cart_body_mass + pole_mass",
+  "isaac_mapping": "isaac_cart_body_mass = moving_mass - pole_mass; no separate 0.005 kg offset is added or subtracted",
+  "sampling_policy": "uniform over five equal bins; sample once per complete run or environment episode",
+  "training_bins_kg": [[0.325, 0.332], [0.332, 0.339], [0.339, 0.346], [0.346, 0.353], [0.353, 0.360]],
+  "normalization_center_kg": 0.3425,
+  "normalization_scale_kg": 0.0175,
+  "fixed_validation_grid_kg": [0.325, 0.332, 0.339, 0.346, 0.348, 0.353, 0.360],
+  "primary_report_points_kg": [0.325, 0.348, 0.360],
+  "coupling_policy": "The exact same sampled moving mass must drive Isaac cart-body mass and the actuator mass feature.",
+  "policy_observes_moving_mass": false,
+  "confidence": "user_approved_bounds; nominal remains a rough estimate",
+  "supersedes": [
+    "artifacts/v3_actuator_mass_contract_20260714_conditioned_0336_0360/moving_mass_contract.json"
+  ]
+}

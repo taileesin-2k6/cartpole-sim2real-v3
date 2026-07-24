@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "campaign_id": "v3_actuator_sealed_heldout_20260715",
+  "sealed_contract": "artifacts/v3_actuator_sealed_heldout_20260715/sealed_contract.json",
+  "source_manifest_sha256": "8dd99fc8599b857775c2710462de76c4c5b309851438467a79646d781c052474",
+  "kinematic_dataset_sha256": "607e4d0d9fe131e96beba93ec2b4865c207d121d7476aa4f93cef0c6a86f046a",
+  "candidate_network_sha256": "86174340c39c25f994bb54da69a00bd0858098ae712ef4380c5ac1852802ebda",
+  "evaluation_mass_kg": 0.348,
+  "true_isaac_replay": true,
+  "replay_input_contract": "applied_pwm_500hz",
+  "pwm_match_fraction": 1.0,
+  "actual_final_gate_evaluations": 1,
+  "pre_gate_launch_failures": [
+    "Direct invocation without PYTHONPATH stopped at ModuleNotFoundError before importing the evaluator, reading replay CSVs, or producing a report; it was not a gate evaluation."
+  ],
+  "result": {
+    "accepted_for_ppo": false,
+    "promotion_eligible_provenance": true,
+    "diagnostic_gate_pass": false,
+    "only_failed_gate": "near_zero_candidate_force_mae_must_not_exceed_base",
+    "base_near_zero_force_mae_n": 0.13911883722764226,
+    "candidate_near_zero_force_mae_n": 0.14043625043209632,
+    "near_zero_force_mae_regression_n": 0.00131741320445406,
+    "candidate_near_zero_abs_force_p90_n": 0.05196974202990533,
+    "real_near_zero_abs_force_p90_n": 0.3248576541105287,
+    "base_overall_force_mae_n": 0.4958040342861078,
+    "candidate_overall_force_mae_n": 0.4004843534713276,
+    "candidate_reversal_mean_abs_error_ms": 4.625953164513239,
+    "candidate_reversal_max_abs_error_ms": 7.182982309099639,
+    "residual_saturation_fraction": 0.029674166020170676,
+    "final_force_clamp_fraction": 0.020461598138091543,
+    "all_other_fidelity_trajectory_reversal_pwm_and_saturation_gates_pass": true
+  },
+  "final_gate_report": "runs/v3_actuator_sealed_heldout_20260715/final_gate_m0348.json",
+  "final_gate_report_sha256": "5e92059f8e18f58e21e046d8eb48b7afca12f9d1686e480bd0f15e12c7b3bd0a",
+  "disposition": "rejected_by_precommitted_strict_near_zero_gate; do not tune or rerun promotion on this campaign",
+  "artifact_manifest_action": "leave accepted_for_ppo=false"
+}
